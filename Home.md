@@ -7,4 +7,4 @@
 
 Andere Namensvorschläge?
 
-Hier geht es zum Konzept.
+Hier geht es zum [Konzept](https://github.com/BenjHawk/drumBot/wiki/drumBot-Konzept).
