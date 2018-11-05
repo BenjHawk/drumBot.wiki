@@ -1,6 +1,3 @@
-# drumBot
-### Konzept
-
 # Anforderungen
 ### alle Anforderungen (aus Foliensatz)
 * must have user stories and wireframes/sketches
