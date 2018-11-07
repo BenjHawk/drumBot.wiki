@@ -24,7 +24,7 @@
 * Lautstärke ändern bei Ausgabe (Master und separate Regler je Komponente)
 * Responsive design
 
-### Nice to have:
+#### Nice to have:
 * Normaler Mode und advanced Mode (schaltbar)
 * Presets
 * Loops mischen; hintereinander [zweite Maske]
