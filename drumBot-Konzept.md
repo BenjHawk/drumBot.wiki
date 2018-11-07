@@ -11,7 +11,7 @@
 
 ***
 
-#Featureliste nach erstem Brainstroming am 07.11.2018:
+# Featureliste nach erstem Brainstroming am 07.11.2018:
 
 ### Featureliste:
 * Loops generieren 
