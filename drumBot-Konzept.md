@@ -14,24 +14,24 @@
 Featureliste nach erstem Brainstroming am 07.11.2018:
 
 Featureliste:
-	- Loops generieren 
-	- Variables Tempo (Metronom)
-	- Verschiedene Schlagzeugsounds (Liste to be set up)
-	- Loops speichern (unter eigenem Useraccount)
-	- Verschiedene Taktmaße
-	- Kleinste Zeiteinheit (16tel?, Skalierbarkeit)
-	- Bereiche markieren und bearbeiten (löschen, kopieren, …)
-	- Lautstärke ändern bei Ausgabe (Master und separate Regler je Komponente)
-	- Responsive design
+	* Loops generieren 
+	* Variables Tempo (Metronom)
+	* Verschiedene Schlagzeugsounds (Liste to be set up)
+	* Loops speichern (unter eigenem Useraccount)
+	* Verschiedene Taktmaße
+	* Kleinste Zeiteinheit (16tel?, Skalierbarkeit)
+	* Bereiche markieren und bearbeiten (löschen, kopieren, …)
+	* Lautstärke ändern bei Ausgabe (Master und separate Regler je Komponente)
+	* Responsive design
 
 Nice to have:
-	- Normaler mode und advanced Mode (schaltbar)
-	- Presets
-	- Loops mischen; hintereinander [zweite Maske]
-	- Mit eigenem Audiofile mischen [nice to have]
-	- Eigene Sounds generieren (customisable Knöpfe)
-	- Effekte (Hall, etc.)
-	- Preset repository
+	* Normaler mode und advanced Mode (schaltbar)
+	* Presets
+	* Loops mischen; hintereinander [zweite Maske]
+	* Mit eigenem Audiofile mischen [nice to have]
+	* Eigene Sounds generieren (customisable Knöpfe)
+	* Effekte (Hall, etc.)
+	* Preset repository
 
 
 # über dieses Dokument
