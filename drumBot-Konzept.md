@@ -4,9 +4,11 @@
 * must use advanced toolkit (eg. angular, vue, react)
 * must have frontend and backend
 * must connect to database or other form of permanent storage
+     * soll wohl irgendwie SQL unterstützen
 * must have advanced authentication (eg. OAuth2)
 * must pass W3 validators; should produce no warnings
 * must be deployed via docker containers or heroku or as VM
+     * [documentation](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
 * kudos: serves actual purpose, looks good, mobile-friendly
 
 ***
