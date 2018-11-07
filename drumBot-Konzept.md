@@ -5,6 +5,7 @@
 * must have frontend and backend
 * must connect to database or other form of permanent storage
      * soll wohl irgendwie SQL unterstützen
+     * z.B.: [SQLite3](https://hub.docker.com/r/nouchka/sqlite3/)
 * must have advanced authentication (eg. OAuth2)
 * must pass W3 validators; should produce no warnings
 * must be deployed via docker containers or heroku or as VM
