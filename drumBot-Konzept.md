@@ -14,7 +14,7 @@
 Featureliste nach erstem Brainstroming am 07.11.2018:
 
 Featureliste:
-	* Loops generieren 
+* Loops generieren 
 	* Variables Tempo (Metronom)
 	* Verschiedene Schlagzeugsounds (Liste to be set up)
 	* Loops speichern (unter eigenem Useraccount)
