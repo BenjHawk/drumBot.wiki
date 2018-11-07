@@ -11,9 +11,9 @@
 
 ***
 
-# Featureliste nach erstem Brainstroming am 07.11.2018:
+### Featureliste nach erstem Brainstroming am 07.11.2018:
 
-### Featureliste:
+#### Featureliste:
 * Loops generieren 
 * Variables Tempo (Metronom)
 * Verschiedene Schlagzeugsounds (Liste to be set up)
