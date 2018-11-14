@@ -3,6 +3,15 @@ Um unser Projekt erfolgreich abzuschließen braucht jeder von uns eine funktions
 
 Es müssen relativ viel Software und diverse Runtimelibraries installiert werden. Ich persönlich empfehle hier den Einsatz einer Virtual Machine. Anstatt den ganzen Kram also in das primäre Betriebssystem einzubinden kann man eine VM aufsetzen innerhalb der sich die Libraries / Dependencies / Apps / etc für die IDE bzw das WT-Projekt installieren lassen. So können wir unser primäres Betriebssystem "sauber" halten.
 
+## Virtuelle Maschine
+(optional)
+
+
+z.B. [Virtual Box](https://www.virtualbox.org/)
+
+
+z.B. [Ubuntu Image](https://www.ubuntu.com/download/desktop/thank-you?country=DE&version=18.04.1&architecture=amd64)
+
 
 ## Visual Studio Code
 VSC ist im Endeffekt ein erweiterter Texteditor.
