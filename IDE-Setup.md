@@ -1,5 +1,8 @@
 Um unser Projekt erfolgreich abzuschließen braucht jeder von uns eine funktionsfähige IDE.
-Diese beinhaltet:
+
+
+Es müssen relativ viel Software und diverse Runtimelibraries installiert werden. Ich persönlich empfehle hier den Einsatz einer Virtual Machine. Anstatt den ganzen Kram also in das primäre Betriebssystem einzubinden kann man eine VM aufsetzen innerhalb der sich die Libraries / Dependencies / Apps / etc für die IDE bzw das WT-Projekt installieren lassen. So können wir unser primäres Betriebssystem "sauber" halten.
+
 
 ## Visual Studio Code
 VSC ist im Endeffekt ein erweiterter Texteditor.
@@ -17,9 +20,10 @@ Ein Java Script Framework, dass es uns erlaubt komplexeren Code übersichtlicher
 Noder.js ist Voraussetzung für die Ausführung von Angular. Node.js kommt mit Docker.
 
 ## Docker
-Eine Art abgespeckte Virtual Machine.
+Eine Art Virtual Machine. Die Grundidee ist von isolierten VMs wegzugehen und sich an einem modularen Konzept zu orientieren. Die theoretischen und technischen Hintergründe sind zwar ganz interessant, aber nicht primär relevant für unser Projekt.
 
 [Home Page](https://www.docker.com/)
+[Tutorial](https://training.play-with-docker.com/)
 
 ## Datenbank Server
 tba
