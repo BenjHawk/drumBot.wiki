@@ -3,6 +3,8 @@ Um unser Projekt erfolgreich abzuschließen braucht jeder von uns eine funktions
 
 Es müssen relativ viel Software und diverse Runtimelibraries installiert werden. Ich persönlich empfehle hier den Einsatz einer Virtual Machine. Anstatt den ganzen Kram also in das primäre Betriebssystem einzubinden kann man eine VM aufsetzen innerhalb der sich die Libraries / Dependencies / Apps / etc für die IDE bzw das WT-Projekt installieren lassen. So können wir unser primäres Betriebssystem "sauber" halten.
 
+Die Installation der Virtuellen Maschine erfordert einen gewissen Zeitaufwand - wenn man sich vorher noch nicht damit vertraut gemacht hat. Zwei Stunden sollte man einplanen. Danach genießt man die Vorteile einer isolierten Arbeitsumgebung.
+
 ## Virtuelle Maschine
 (optional)
 
