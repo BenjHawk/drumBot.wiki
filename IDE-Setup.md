@@ -12,6 +12,8 @@ z.B. [Virtual Box](https://www.virtualbox.org/)
 
 z.B. [Ubuntu Image](https://www.ubuntu.com/download/desktop/thank-you?country=DE&version=18.04.1&architecture=amd64)
 
+Um Dateien zwischen dem Host-System und der VM auszutauschen sollten die sogenannten **Guest Additions** installiert sein. Der Download des ISO-Files ist gut versteckt und findet sich unter folgendem [Link](http://download.virtualbox.org/virtualbox/) unter der jeweiligen Versionsnummer der installierten VM unter dem Dateinamen **VBoxGuestAdditions_5.2.22.iso**
+
 
 ## Visual Studio Code
 VSC ist im Endeffekt ein erweiterter Texteditor.
