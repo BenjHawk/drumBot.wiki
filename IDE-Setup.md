@@ -5,8 +5,7 @@ Es müssen relativ viel Software und diverse Runtimelibraries installiert werden
 
 Die Installation der Virtuellen Maschine erfordert einen gewissen Zeitaufwand - wenn man sich vorher noch nicht damit vertraut gemacht hat. Zwei Stunden sollte man einplanen. Danach genießt man die Vorteile einer isolierten Arbeitsumgebung.
 
-## Virtuelle Maschine
-(optional)
+## Virtuelle Maschine (optional)
 
 
 z.B. [Virtual Box](https://www.virtualbox.org/)
