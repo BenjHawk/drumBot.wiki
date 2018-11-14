@@ -32,6 +32,7 @@ Noder.js ist Voraussetzung für die Ausführung von Angular. Node.js kommt mit D
 Eine Art Virtual Machine. Die Grundidee ist von isolierten VMs wegzugehen und sich an einem modularen Konzept zu orientieren. Die theoretischen und technischen Hintergründe sind zwar ganz interessant, aber nicht primär relevant für unser Projekt.
 
 [Home Page](https://www.docker.com/)
+
 [Tutorial](https://training.play-with-docker.com/)
 
 ## Datenbank Server
