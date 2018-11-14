@@ -29,7 +29,7 @@ Ein Java Script Framework, dass es uns erlaubt komplexeren Code übersichtlicher
 [Tutorial](https://angular.io/guide/quickstart)
 
 ## Node.js
-Noder.js ist Voraussetzung für die Ausführung von Angular. Node.js kommt mit Docker.
+Node.js ist Voraussetzung für die Ausführung von Angular. Node.js kommt mit Docker.
 
 ## Docker
 Eine Art Virtual Machine. Die Grundidee ist von isolierten VMs wegzugehen und sich an einem modularen Konzept zu orientieren. Die theoretischen und technischen Hintergründe sind zwar ganz interessant, aber nicht primär relevant für unser Projekt.
