@@ -36,7 +36,7 @@ Node.js ist Voraussetzung für die Ausführung von Angular. Node.js kommt mit Do
 
 [Home Page](https://www.docker.com/)
 
-[Installation Guide](https://docs.docker.com/install/)
+[Installation Guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository)
 
 [Tutorial](https://training.play-with-docker.com/)
 
