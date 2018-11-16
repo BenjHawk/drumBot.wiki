@@ -13,7 +13,7 @@ z.B. [Virtual Box](https://www.virtualbox.org/)
 
 z.B. [Ubuntu Image](https://www.ubuntu.com/download/desktop/thank-you?country=DE&version=18.04.1&architecture=amd64)
 
-Sollte der Austausch von Dateien zwischen dem Host-System und der VM erwünscht sein, müssen die sogenannten **Guest Additions** installiert sein. Eine Installationsanleitung befindet sich [hier](https://www.virtualbox.org/manual/ch04.html#idm2100). Eine *Kurzanleitung* befindet sich außerdem [hier](https://github.com/BenjHawk/drumBot/wiki/VirtualBox-Guest-Additions) im Wiki.
+Sollte der Austausch von Dateien zwischen dem Host-System und der VM erwünscht sein, müssen die sogenannten **Guest Additions** installiert sein. Eine Installationsanleitung befindet sich [hier](https://www.virtualbox.org/manual/ch04.html#idm2100). Eine **Kurzanleitung** befindet sich außerdem [hier](https://github.com/BenjHawk/drumBot/wiki/VirtualBox-Guest-Additions) im Wiki.
 
 
 ## Visual Studio Code
