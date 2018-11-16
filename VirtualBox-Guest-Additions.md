@@ -12,7 +12,7 @@ Ein paar persönliche Anmerkungen zur Installation von Linux(Gastsystem) unter W
 * reboot
 * Geräte -> Gemeinsame Ordner -> Gemeinsame Ordner
      * Hier das Shared Folder definieren, indem der Pfad im Windows(Host)-Filesystem deklariert wird
-* In Linux(Gast) mittels Terminal und dem Befehl _sudo usermod -aG docker <username>_ den Benutzer mit Namen <username> in die Gruppe docker hinzufügen
+* In Linux(Gast) mittels Terminal und dem Befehl _sudo usermod -aG docker username_ den Benutzer mit Namen username in die Gruppe docker hinzufügen
 * reboot
 
 
