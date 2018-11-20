@@ -1,0 +1,1 @@
+![Erster Designentwurf](https://imgur.com/a/FUkmzZg)!
