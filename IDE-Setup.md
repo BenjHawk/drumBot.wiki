@@ -1,7 +1,7 @@
 Um unser Projekt erfolgreich abzuschließen braucht jeder von uns eine funktionsfähige IDE.
 
 
-Es müssen relativ viel Software und diverse Runtimelibraries installiert werden. Ich persönlich empfehle hier den Einsatz einer Virtual Machine. Anstatt den ganzen Kram also in das primäre Betriebssystem einzubinden kann man eine VM aufsetzen innerhalb der sich die Libraries / Dependencies / Apps / etc installieren lassen. So können wir unser primäres Betriebssystem "sauber" halten.
+Es müssen relativ viel Software und diverse Runtimelibraries installiert werden. Je nach Gusto empfiehlt sich hier der Einsatz einer Virtual Machine. Anstatt den ganzen Kram also in das primäre Betriebssystem einzubinden kann man eine VM aufsetzen innerhalb der sich die Libraries / Dependencies / Apps / etc installieren lassen. So können wir unser host Betriebssystem "sauber" halten.
 
 Die Installation der Virtuellen Maschine erfordert einen gewissen Zeitaufwand - wenn man sich vorher noch nicht damit vertraut gemacht hat. Zwei Stunden sollte man einplanen. Danach genießt man die Vorteile einer isolierten Arbeitsumgebung.
 
@@ -39,6 +39,8 @@ Node.js ist Voraussetzung für die Ausführung von Angular.
 [Installation Guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository)
 
 [Tutorial](https://training.play-with-docker.com/)
+
+Der Erstellungsprozess des Dockerfiles wird vermutlich am Ende des Projektes stehen. Grundsätzlich gilt: läuft die App unter Ubuntu, dann läuft sie auch im Docker-Container.
 
 ## Datenbank Server
 tba
