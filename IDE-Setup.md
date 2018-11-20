@@ -24,8 +24,6 @@ Zu finden [hier](https://code.visualstudio.com/Download).
 ## Angular
 Ein Java Script Framework, dass es uns erlaubt komplexeren Code übersichtlicher zu generieren.
 
-[Download Seite]()
-
 [Tutorial](https://angular.io/guide/quickstart)
 
 ## Node.js
