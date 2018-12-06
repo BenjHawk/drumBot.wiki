@@ -17,6 +17,7 @@
 
 ## Angular
 `npm install -g @angular/cli`
+ausführliche [Installationsanleitung](https://angular.io/guide/quickstart)
 
 # Usermanual
 
