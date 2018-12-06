@@ -16,7 +16,7 @@ Neuen user im Alpine anlegen `adduser wtuser`. Im nachfolgenden Prompt Passwort*
 
 Neuen user im samba server anlegen `smbpasswd -a wtuser` Wichig: für den Samba-user das selbe Passwort* verwenden.
 
-Prüfen, ob das Verzeichnis `/home/wtuser` angelegt wurde. Unterverzeichnis erstellen `/home/wtuser/wtprojekt` und Berechtigungen ändern `chmod -r 0777 /home/wtuser/wtprojekt`
+Prüfen, ob das Verzeichnis `/home/wtuser` angelegt wurde. Unterverzeichnis erstellen `/home/wtuser/wtprojekt` und Berechtigungen ändern `chmod -R 0777 /home/wtuser/wtprojekt`
 
 Backup von file `/etc/samba/smb.conf` anlegen. File mit folgenden Werten überschreiben:
 
