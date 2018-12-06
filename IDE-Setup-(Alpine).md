@@ -73,4 +73,4 @@ Eventuell funktioniert nur der Zugriff auf die IPv6 Adresse
 `ifconfig` im Terminal ausführen. In der Ausgabe finden sich irgengwo im Text zwei IP-Adressen. Unter `eth0` findet sich die nach außen sichtbare(?) IP Adresse. Unter `lo` die lokale, die vermutlich nicht anzusprechen ist.
 
 ## Server starten
-Den server startet man mit dem Befehl `ng serve -host IP -port PORT` also z.B. `alpine:/home/wtuser/wtprojekt# ng serve -host 192.168.9.1 -port 8080`
+Den server startet man mit dem Befehl `ng serve -host IP -port PORT` also z.B. `alpine:/home/wtuser/wtprojekt# ng serve --host 192.168.9.1 --port 8080`
