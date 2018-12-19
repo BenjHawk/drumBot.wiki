@@ -8,3 +8,5 @@
 Andere Namensvorschläge?
 
 Hier geht es zum [Konzept](https://github.com/BenjHawk/drumBot/wiki/drumBot-Konzept).
+
+Am Ende des Developements die App ["Dockerisieren"](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
